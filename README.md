@@ -70,11 +70,11 @@ arduino-cli upload -p COM7 --fqbn "esp32:esp32:esp32s3:FlashSize=16M,PartitionSc
 
 AutoJs6 脚本，运行在 OPPO Find X6 Pro：读取百度地图导航通知与无障碍节点，解析方向/距离/路名/限速/歌名，通过 UDP 广播发现板子 IP 后 POST 到 `/hud`。脚本含无障碍与通知监听权限的自动授权、运行降频。
 
-### 外壳（`ase/`）
+### 外壳（`case/`）
 
 `make_case.py` 参数化建模（trimesh + manifold3d），输出 `hud_case_front.stl` / `hud_case_back.stl`，`make_dims.py` 生成尺寸示意图。
 
-- 外径 Φ68、内腔 Φ63、壁厢 2.5、歡面开孔 Φ46.8.、边框 1.6
+- 外径 Φ68、内腔 Φ63、壁厚 2.5、正面开孔 Φ46.8、边框 1.6
 - 筒身 z10.6，容纳 9.1mm 厚模组
 - 3 个 Φ3.6 螺丝柱（r29.5 / 60°、180°、300°），与模组自带铜柱错开 60°
 - 后盖 Φ68×2.2，M2 自攻，内侧压环把模组顶在边框上
