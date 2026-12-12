@@ -1,0 +1,26 @@
+# 构建产物
+build/
+build_test/
+build_v3/
+*.map
+*.elf
+*.merged.bin
+*.bin.tmp
+
+# 依赖与工具
+node_modules/
+tools/
+
+# 临时 / 中间文件
+_pdd/
+ui_preview/
+build_log.txt
+server_out.txt
+server_err.txt
+hud_recv.log
+tp_debug.txt
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
